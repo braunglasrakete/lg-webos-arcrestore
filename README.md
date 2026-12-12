@@ -4,13 +4,15 @@
 
 ARC Restore returns a rooted LG webOS TV to its previous **Sound Out** when disconnecting a Bluetooth speaker sends audio back to the built-in TV speakers. Tested on an LG C3 running webOS 24 with an HDMI ARC/eARC soundbar.
 
-[Download the v1.0.0 IPK](https://github.com/braunglasrakete/lg-webos-arcrestore/releases/download/v1.0.0/org.arc-restore.app_1.0.0_all.ipk)
+[Download the latest stable IPK](https://github.com/braunglasrakete/lg-webos-arcrestore/releases/latest)
+
+Package ID: `org.arc-restore.app`. Stable releases contain one installable IPK built and validated with the LG webOS TV CLI. The app requires root and Homebrew Channel's root service; Developer Mode alone is not sufficient.
 
 ## Install and enable
 
 Requires a rooted LG webOS TV with [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel) and its root service working.
 
-1. Sideload the IPK. If you use the webOS CLI, replace `webos` with your device name.
+1. Install the IPK from the latest GitHub release (or a compatible Homebrew Channel catalog if listed). If you sideload with the webOS CLI, replace `webos` with your device name.
 
    ```sh
    ares-install -d webos org.arc-restore.app_1.0.0_all.ipk
